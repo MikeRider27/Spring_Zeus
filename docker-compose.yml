@@ -1,0 +1,21 @@
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 10.89.0.0/24
+
+services:
+  spring-zeus-app:
+    build: .
+    image: spring-zeus:latest
+    container_name: spring-zeus-app
+    restart: unless-stopped
+    ports:
+      - "${SERVER_PORT:-8080}:8080"
+    environment:
+      DB_HOST: ${DB_HOST:-192.168.11.220}
+      DB_PORT: ${DB_PORT:-5436}
+      DB_NAME: ${DB_NAME:-spring_zeus}
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-123}
+      SERVER_PORT: 8080

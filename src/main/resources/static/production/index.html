@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../images/favicon-32x32.svg" type="image/svg+xml" sizes="32x32">
+    <link rel="icon" href="../images/favicon-16x16.svg" type="image/svg+xml" sizes="16x16">
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.svg" sizes="180x180">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <meta name="theme-color" content="#2a3f54">
+    <meta name="msapplication-TileColor" content="#2a3f54">
+
+    <title>Dashboard | Spring-ZEUS</title>
+
+    <script type="module" crossorigin src="/js/dom-CQgPirlD.js"></script>
+    <script type="module" crossorigin src="/js/logger-DvTFZCmm.js"></script>
+    <script type="module" crossorigin src="/js/init-nqEKXOBN.js"></script>
+    <script type="module" crossorigin src="/js/rolldown-runtime-DCIKVfrU.js"></script>
+    <script type="module" crossorigin src="/js/vendor-forms-21UwHiVM.js"></script>
+    <script type="module" crossorigin src="/js/vendor-echarts-BR0YpTnG.js"></script>
+    <script type="module" crossorigin src="/js/cropper.esm.raw-CwbD74UF.js"></script>
+    <script type="module" crossorigin src="/js/vendor-chartjs-BMnHYBQu.js"></script>
+    <script type="module" crossorigin src="/js/vendor-core-MNZ0Vt-F.js"></script>
+    <script type="module" crossorigin src="/js/vendor-tables-Dugqs6iD.js"></script>
+    <script type="module" crossorigin src="/js/vendor-tables-ext-CS-z1T4z.js"></script>
+    <script type="module" crossorigin src="/js/vendor-utils-CJuYIZLr.js"></script>
+    <script type="module" crossorigin src="/js/vendor-maps-Bm1ilmn3.js"></script>
+    <script type="module" crossorigin src="/js/echarts-DdREsc1J.js"></script>
+    <script type="module" crossorigin src="/js/maps-dPK1P_-u.js"></script>
+    <script type="module" crossorigin src="/js/weather-BDY7Y-qR.js"></script>
+    <script type="module" crossorigin src="/js/purify.es-BXwCToHK.js"></script>
+    <script type="module" crossorigin src="/js/security-1ZVWYXPy.js"></script>
+    <script type="module" crossorigin src="/js/main-minimal-DMfmYVCz.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/init-mMiJo2ZP.css">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-forms-BAKshgBM.css">
+    <link rel="stylesheet" crossorigin href="/assets/cropper.esm-Bkap2va_.css">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-maps-Ds4Udj8m.css">
+    <script src="/js-app/common.js" defer></script>
+  </head>
+
+  <body class="nav-md">
+    <div class="container body">
+      <div class="main_container">
+        <aside class="col-md-3 left_col" aria-label="Sidebar de navegación">
+          <div class="left_col scroll-view">
+            <div class="navbar nav_title border-0">
+              <a href="index.html" class="site_title"><img src="../images/logo.svg" alt="Spring-ZEUS" class="logo-full logo-main" loading="lazy"><img src="../images/logo-icon.svg" alt="Spring-ZEUS" class="logo-icon" loading="lazy"></a>
+            </div>
+
+            <div class="clearfix"></div>
+
+            <div class="profile clearfix">
+              <div class="profile_pic">
+                <img src="../images/img.jpg" alt="Foto de perfil" class="img-circle profile_img" loading="lazy">
+              </div>
+              <div class="profile_info">
+                <span>Bienvenido,</span>
+                <h4 id="sidebarUserName">&nbsp;</h4>
+              </div>
+            </div>
+
+            <br />
+
+            <div id="sidebar-menu" class="main_menu_side hidden-print main_menu">
+              <div class="menu_section">
+                <h3>Spring-ZEUS</h3>
+                <ul class="nav side-menu">
+                  <li><a href="index.html"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+                  <li><a href="categorias.html"><i class="bi bi-tags"></i> Categorías</a></li>
+                  <li><a href="productos.html"><i class="bi bi-box-seam"></i> Productos</a></li>
+                  <li><a href="clientes.html"><i class="bi bi-people"></i> Clientes</a></li>
+                  <li><a href="proveedores.html"><i class="bi bi-truck"></i> Proveedores</a></li>
+                  <li><a href="ventas.html"><i class="bi bi-cart-check"></i> Ventas</a></li>
+                  <li><a href="compras.html"><i class="bi bi-bag-plus"></i> Compras</a></li>
+                  <li id="menuUsuariosItem" style="display:none"><a href="usuarios.html"><i class="bi bi-person-gear"></i> Usuarios</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="sidebar-footer hidden-small">
+              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Cerrar sesión" href="#" id="sidebarLogoutBtn">
+                <span class="fas fa-power-off" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="top_nav">
+          <div class="nav_menu d-flex align-items-center justify-content-between">
+              <div class="nav toggle">
+                <a id="menu_toggle"><i class="fas fa-bars"></i></a>
+              </div>
+              <nav class="nav navbar-nav ms-auto">
+              <ul class="navbar-right d-flex align-items-center gap-3 pe-3">
+                <li class="nav-item dropdown">
+                  <a href="#" role="button" class="user-profile dropdown-toggle" aria-haspopup="true" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="../images/img.jpg" alt=""><span id="topNavUserName">Usuario</span>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-usermenu dropdown-menu-sm" aria-labelledby="navbarDropdown">
+                    <span class="dropdown-item-text text-muted small" id="topNavUserRol">&nbsp;</span>
+                    <a class="dropdown-item" href="#" id="topNavLogoutBtn"><i class="fas fa-sign-out-alt float-end"></i> Cerrar sesión</a>
+                  </div>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+
+        <main class="right_col" role="main" aria-label="Contenido principal">
+          <h1 class="visually-hidden">Dashboard</h1>
+          <div class="row gy-4 mb-4">
+            <div class="col-xl-3 col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="flex-shrink-0 me-3">
+                      <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
+                        <i class="fas fa-cash-register fs-4"></i>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1">
+                      <h6 class="text-muted text-uppercase mb-1 small">Ventas de hoy</h6>
+                      <h4 class="mb-0" id="statVentasHoy">Gs. 0</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="flex-shrink-0 me-3">
+                      <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
+                        <i class="fas fa-truck-loading fs-4"></i>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1">
+                      <h6 class="text-muted text-uppercase mb-1 small">Compras de hoy</h6>
+                      <h4 class="mb-0" id="statComprasHoy">Gs. 0</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="flex-shrink-0 me-3">
+                      <div class="bg-info text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
+                        <i class="fas fa-box-open fs-4"></i>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1">
+                      <h6 class="text-muted text-uppercase mb-1 small">Productos activos</h6>
+                      <h4 class="mb-0" id="statProductos">0</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="flex-shrink-0 me-3">
+                      <div class="bg-danger text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
+                        <i class="fas fa-exclamation-triangle fs-4"></i>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1">
+                      <h6 class="text-muted text-uppercase mb-1 small">Stock bajo</h6>
+                      <h4 class="mb-0" id="statStockBajo">0</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row gy-4">
+            <div class="col-lg-8">
+              <div class="card">
+                <div class="card-header"><strong>Ventas de los últimos 6 meses</strong></div>
+                <div class="card-body">
+                  <canvas id="chartVentasMes" height="110"></canvas>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="card">
+                <div class="card-header"><strong>Productos con stock bajo</strong></div>
+                <div class="card-body p-0">
+                  <table class="table table-hover mb-0">
+                    <thead>
+                      <tr><th>Código</th><th>Producto</th><th class="text-end">Stock</th></tr>
+                    </thead>
+                    <tbody id="tablaStockBajo">
+                      <tr><td colspan="3" class="text-center text-muted">Cargando...</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <footer>
+          <div class="float-end">
+            Spring-ZEUS &copy; 2026 &mdash; Sistema de compra-venta
+          </div>
+          <div class="clearfix"></div>
+        </footer>
+      </div>
+    </div>
+
+    <script src="/js-app/dashboard.js" defer></script>
+
+  </body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../images/favicon-32x32.svg" type="image/svg+xml" sizes="32x32">
+    <link rel="icon" href="../images/favicon-16x16.svg" type="image/svg+xml" sizes="16x16">
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.svg" sizes="180x180">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <meta name="theme-color" content="#2a3f54">
+    <meta name="msapplication-TileColor" content="#2a3f54">
+
+    <title>Ingresar | Spring-ZEUS</title>
+
+    <script type="module" crossorigin src="/js/dom-CQgPirlD.js"></script>
+    <script type="module" crossorigin src="/js/logger-DvTFZCmm.js"></script>
+    <script type="module" crossorigin src="/js/init-nqEKXOBN.js"></script>
+    <script type="module" crossorigin src="/js/rolldown-runtime-DCIKVfrU.js"></script>
+    <script type="module" crossorigin src="/js/vendor-forms-21UwHiVM.js"></script>
+    <script type="module" crossorigin src="/js/vendor-echarts-BR0YpTnG.js"></script>
+    <script type="module" crossorigin src="/js/cropper.esm.raw-CwbD74UF.js"></script>
+    <script type="module" crossorigin src="/js/vendor-chartjs-BMnHYBQu.js"></script>
+    <script type="module" crossorigin src="/js/vendor-core-MNZ0Vt-F.js"></script>
+    <script type="module" crossorigin src="/js/vendor-tables-Dugqs6iD.js"></script>
+    <script type="module" crossorigin src="/js/vendor-tables-ext-CS-z1T4z.js"></script>
+    <script type="module" crossorigin src="/js/vendor-utils-CJuYIZLr.js"></script>
+    <script type="module" crossorigin src="/js/vendor-maps-Bm1ilmn3.js"></script>
+    <script type="module" crossorigin src="/js/echarts-DdREsc1J.js"></script>
+    <script type="module" crossorigin src="/js/maps-dPK1P_-u.js"></script>
+    <script type="module" crossorigin src="/js/weather-BDY7Y-qR.js"></script>
+    <script type="module" crossorigin src="/js/purify.es-BXwCToHK.js"></script>
+    <script type="module" crossorigin src="/js/security-1ZVWYXPy.js"></script>
+    <script type="module" crossorigin src="/js/main-minimal-DMfmYVCz.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/init-mMiJo2ZP.css">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-forms-BAKshgBM.css">
+    <link rel="stylesheet" crossorigin href="/assets/cropper.esm-Bkap2va_.css">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-maps-Ds4Udj8m.css">
+
+    <style>
+      .login-bg {
+        background: linear-gradient(135deg, #2A3F54 0%, #34495e 100%);
+        min-height: 100vh;
+      }
+      .login-input-group .form-control,
+      .login-input-group .input-group-text,
+      .login-input-group .btn {
+        height: 38px;
+        line-height: 1.5;
+      }
+      .login-input-group .form-control { border-radius: 0; }
+      .login-input-group .input-group-text { border-radius: 0.375rem 0 0 0.375rem; }
+      .login-input-group .btn {
+        border-radius: 0 0.375rem 0.375rem 0;
+        border-color: rgb(222, 226, 230) !important;
+      }
+      .login-input-group .form-control:focus { box-shadow: none; border-color: #86b7fe; }
+    </style>
+  </head>
+
+  <body class="login-bg">
+    <div class="container-fluid d-flex align-items-center justify-content-center min-vh-100">
+      <div class="row justify-content-center w-100">
+        <div class="col-xl-4 col-lg-5 col-md-6 col-sm-8 col-10">
+
+          <div class="card" id="loginCard">
+            <div class="card-body p-5">
+              <div class="text-center mb-4">
+                <img src="../images/logo-dark.svg" alt="Spring-ZEUS" style="height:44px" class="mb-2">
+                <p class="text-muted">Sistema de compra-venta</p>
+              </div>
+
+              <div id="loginError" class="alert alert-danger d-none" role="alert"></div>
+
+              <form id="loginForm">
+                <div class="mb-3">
+                  <label for="username" class="form-label text-muted">Usuario</label>
+                  <div class="input-group login-input-group">
+                    <span class="input-group-text bg-light border-end-0"><i class="fas fa-user text-muted"></i></span>
+                    <input type="text" class="form-control border-start-0 ps-0" id="username" placeholder="Ingresa tu usuario" required autofocus>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="password" class="form-label text-muted">Contraseña</label>
+                  <div class="input-group login-input-group">
+                    <span class="input-group-text bg-light border-end-0"><i class="fas fa-lock text-muted"></i></span>
+                    <input type="password" class="form-control border-start-0 ps-0" id="password" placeholder="Ingresa tu contraseña" required>
+                    <button class="btn btn-outline-secondary border-start-0" type="button" id="togglePassword">
+                      <i class="fas fa-eye" id="eyeIcon"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="d-grid mb-3">
+                  <button type="submit" class="btn btn-primary btn-lg" id="btnLogin">
+                    <i class="fas fa-sign-in-alt me-2"></i>Ingresar
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="text-center mt-4">
+            <p class="text-light opacity-75 mb-0">&copy; 2026 Spring-ZEUS. Todos los derechos reservados.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const togglePassword = document.getElementById('togglePassword');
+        const passwordInput = document.getElementById('password');
+        const eyeIcon = document.getElementById('eyeIcon');
+        const errorBox = document.getElementById('loginError');
+        const btnLogin = document.getElementById('btnLogin');
+
+        togglePassword.addEventListener('click', function () {
+          const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+          passwordInput.setAttribute('type', type);
+          eyeIcon.classList.toggle('fa-eye');
+          eyeIcon.classList.toggle('fa-eye-slash');
+        });
+
+        document.getElementById('loginForm').addEventListener('submit', async function (e) {
+          e.preventDefault();
+          errorBox.classList.add('d-none');
+          btnLogin.disabled = true;
+          try {
+            const res = await fetch('/api/auth/login', {
+              method: 'POST',
+              credentials: 'include',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                username: document.getElementById('username').value,
+                password: document.getElementById('password').value,
+              }),
+            });
+            if (!res.ok) {
+              const data = await res.json().catch(() => ({}));
+              throw new Error(data.message || 'Usuario o contraseña incorrectos');
+            }
+            window.location.href = 'index.html';
+          } catch (err) {
+            errorBox.textContent = err.message;
+            errorBox.classList.remove('d-none');
+          } finally {
+            btnLogin.disabled = false;
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../images/favicon-32x32.svg" type="image/svg+xml" sizes="32x32">
+    <link rel="icon" href="../images/favicon-16x16.svg" type="image/svg+xml" sizes="16x16">
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.svg" sizes="180x180">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <meta name="theme-color" content="#2a3f54">
+    <meta name="msapplication-TileColor" content="#2a3f54">
+
+    <title>Compras | Spring-ZEUS</title>
+
+    <script type="module" crossorigin src="/js/dom-CQgPirlD.js"></script>
+    <script type="module" crossorigin src="/js/logger-DvTFZCmm.js"></script>
+    <script type="module" crossorigin src="/js/init-nqEKXOBN.js"></script>
+    <script type="module" crossorigin src="/js/rolldown-runtime-DCIKVfrU.js"></script>
+    <script type="module" crossorigin src="/js/vendor-forms-21UwHiVM.js"></script>
+    <script type="module" crossorigin src="/js/vendor-echarts-BR0YpTnG.js"></script>
+    <script type="module" crossorigin src="/js/cropper.esm.raw-CwbD74UF.js"></script>
+    <script type="module" crossorigin src="/js/vendor-chartjs-BMnHYBQu.js"></script>
+    <script type="module" crossorigin src="/js/vendor-core-MNZ0Vt-F.js"></script>
+    <script type="module" crossorigin src="/js/vendor-tables-Dugqs6iD.js"></script>
+    <script type="module" crossorigin src="/js/vendor-tables-ext-CS-z1T4z.js"></script>
+    <script type="module" crossorigin src="/js/vendor-utils-CJuYIZLr.js"></script>
+    <script type="module" crossorigin src="/js/vendor-maps-Bm1ilmn3.js"></script>
+    <script type="module" crossorigin src="/js/echarts-DdREsc1J.js"></script>
+    <script type="module" crossorigin src="/js/maps-dPK1P_-u.js"></script>
+    <script type="module" crossorigin src="/js/weather-BDY7Y-qR.js"></script>
+    <script type="module" crossorigin src="/js/purify.es-BXwCToHK.js"></script>
+    <script type="module" crossorigin src="/js/security-1ZVWYXPy.js"></script>
+    <script type="module" crossorigin src="/js/main-minimal-DMfmYVCz.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/init-mMiJo2ZP.css">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-forms-BAKshgBM.css">
+    <link rel="stylesheet" crossorigin href="/assets/cropper.esm-Bkap2va_.css">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-maps-Ds4Udj8m.css">
+    <script src="/js-app/common.js" defer></script>
+  </head>
+
+  <body class="nav-md">
+    <div class="container body">
+      <div class="main_container">
+        <aside class="col-md-3 left_col" aria-label="Sidebar de navegación">
+          <div class="left_col scroll-view">
+            <div class="navbar nav_title border-0">
+              <a href="index.html" class="site_title"><img src="../images/logo.svg" alt="Spring-ZEUS" class="logo-full logo-main" loading="lazy"><img src="../images/logo-icon.svg" alt="Spring-ZEUS" class="logo-icon" loading="lazy"></a>
+            </div>
+
+            <div class="clearfix"></div>
+
+            <div class="profile clearfix">
+              <div class="profile_pic">
+                <img src="../images/img.jpg" alt="Foto de perfil" class="img-circle profile_img" loading="lazy">
+              </div>
+              <div class="profile_info">
+                <span>Bienvenido,</span>
+                <h4 id="sidebarUserName">&nbsp;</h4>
+              </div>
+            </div>
+
+            <br />
+
+            <div id="sidebar-menu" class="main_menu_side hidden-print main_menu">
+              <div class="menu_section">
+                <h3>Spring-ZEUS</h3>
+                <ul class="nav side-menu">
+                  <li><a href="index.html"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+                  <li><a href="categorias.html"><i class="bi bi-tags"></i> Categorías</a></li>
+                  <li><a href="productos.html"><i class="bi bi-box-seam"></i> Productos</a></li>
+                  <li><a href="clientes.html"><i class="bi bi-people"></i> Clientes</a></li>
+                  <li><a href="proveedores.html"><i class="bi bi-truck"></i> Proveedores</a></li>
+                  <li><a href="ventas.html"><i class="bi bi-cart-check"></i> Ventas</a></li>
+                  <li><a href="compras.html"><i class="bi bi-bag-plus"></i> Compras</a></li>
+                  <li id="menuUsuariosItem" style="display:none"><a href="usuarios.html"><i class="bi bi-person-gear"></i> Usuarios</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="sidebar-footer hidden-small">
+              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Cerrar sesión" href="#" id="sidebarLogoutBtn">
+                <span class="fas fa-power-off" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="top_nav">
+          <div class="nav_menu d-flex align-items-center justify-content-between">
+              <div class="nav toggle">
+                <a id="menu_toggle"><i class="fas fa-bars"></i></a>
+              </div>
+              <nav class="nav navbar-nav ms-auto">
+              <ul class="navbar-right d-flex align-items-center gap-3 pe-3">
+                <li class="nav-item dropdown">
+                  <a href="#" role="button" class="user-profile dropdown-toggle" aria-haspopup="true" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="../images/img.jpg" alt=""><span id="topNavUserName">Usuario</span>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-usermenu dropdown-menu-sm" aria-labelledby="navbarDropdown">
+                    <span class="dropdown-item-text text-muted small" id="topNavUserRol">&nbsp;</span>
+                    <a class="dropdown-item" href="#" id="topNavLogoutBtn"><i class="fas fa-sign-out-alt float-end"></i> Cerrar sesión</a>
+                  </div>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+
+        <main class="right_col" role="main" aria-label="Contenido principal">
+          <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+              <strong>Compras</strong>
+              <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalCompra" id="btnNuevaCompra">
+                <i class="fas fa-plus"></i> Nueva compra
+              </button>
+            </div>
+            <div class="card-body">
+              <table class="table table-striped" id="tablaCompras">
+                <thead>
+                  <tr><th>#</th><th>Fecha</th><th>Proveedor</th><th>Registrado por</th><th class="text-end">Total</th><th>Estado</th><th class="text-end">Acciones</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="modal fade" id="modalCompra" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+              <div class="modal-content">
+                <form id="formCompra">
+                  <div class="modal-header">
+                    <h5 class="modal-title">Nueva compra</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                  </div>
+                  <div class="modal-body">
+                    <div class="mb-3">
+                      <label class="form-label">Proveedor</label>
+                      <select class="form-select" id="compraProveedor" required></select>
+                    </div>
+                    <table class="table table-sm" id="tablaDetalleCompra">
+                      <thead>
+                        <tr><th>Producto</th><th style="width:110px">Cantidad</th><th style="width:130px" class="text-end">Precio</th><th style="width:130px" class="text-end">Subtotal</th><th style="width:40px"></th></tr>
+                      </thead>
+                      <tbody></tbody>
+                    </table>
+                    <button type="button" class="btn btn-outline-primary btn-sm" id="btnAgregarLineaCompra"><i class="fas fa-plus"></i> Agregar producto</button>
+                    <div class="text-end mt-3">
+                      <h5>Total: Gs. <span id="compraTotal">0,00</span></h5>
+                    </div>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Registrar compra</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal fade" id="modalDetalleCompra" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Detalle de compra</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <table class="table table-sm">
+                    <thead><tr><th>Producto</th><th class="text-end">Cant.</th><th class="text-end">Precio</th><th class="text-end">Subtotal</th></tr></thead>
+                    <tbody id="detalleCompraBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <footer>
+          <div class="float-end">
+            Spring-ZEUS &copy; 2026 &mdash; Sistema de compra-venta
+          </div>
+          <div class="clearfix"></div>
+        </footer>
+      </div>
+    </div>
+
+    <script src="/js-app/compras.js" defer></script>
+
+  </body>
+</html>
